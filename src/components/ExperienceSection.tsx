@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    role: "Deputy Manager – Usha Social Services",
+    role: "Manager – Usha Social Services",
     org: "Usha International Ltd.",
     period: "July 2024 – Present",
     highlights: [
