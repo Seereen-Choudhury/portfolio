@@ -8,7 +8,7 @@ const education = [
 
 const certifications = [
   "Introduction to ESG – Corporate Finance Institute",
-  "Sustainability and Corporate ESG – Reliance Foundation"
+  "Sustainability and Corporate ESG – Reliance Foundation",
   "Tableau Desktop for Data Analysis and Visualization – Udemy",
 ];
 
